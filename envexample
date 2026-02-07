@@ -1,0 +1,9 @@
+PORT=5000
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=cs_support_runtera
+DB_PORT=8889
+JWT_SECRET=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+JWT_EXPIRES_IN=1000d
+FRONTEND_URL=http://localhost:3000
